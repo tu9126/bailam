@@ -1,0 +1,19 @@
+=== CAU 2-4 ===
+System users: 25
+System groups: 55
+=== CAU 8-9 ===
+-rw-r----- 1 tran_viet_hoang tran_viet_hoang 0 Dec 26 09:43 data/dsuser
+drwxr-x--- 2 tran_viet_hoang tran_viet_hoang 4096 Dec 26 09:43 data/test_dir
+-rw-r----- 1 tran_viet_hoang tran_viet_hoang    0 Dec 26 09:43 data/test_file
+=== CAU 60 ===
+một hai ba
+mộtmột haihai baba
+Dog cat Doggy
+=== CAU 61-66 ===
+W5: Frank Zappa
+W5: Alice Smith
+FrankBase: 1660
+OTTotal: 3535
+FrankAvgHrs: 41.5
+OTCount: 2
+AvgWage: 20
